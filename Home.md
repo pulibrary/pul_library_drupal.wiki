@@ -1,1 +1,1 @@
-Welcome to the pul_library_drupal wiki!
+Core Princeton Library Drupal Site Documentation

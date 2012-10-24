@@ -10,6 +10,7 @@ sudo yum --enablerepo=remi,remi-test install php-mysql php-pgsql php-pecl-mongo 
 ```
 
 ## Varnish Installation
+http://www.how2centos.com/install-varnish-centos-6/
 ```
 sudo rpm -Uvh http://repo.varnish-cache.org/redhat/varnish-3.0/el6/x86_64/varnish-libs-3.0.3-1.el6.x86_64.rpm
 sudo rpm -Uvh http://repo.varnish-cache.org/redhat/varnish-3.0/el6/x86_64/varnish-docs-3.0.3-1.el6.x86_64.rpm

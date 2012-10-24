@@ -17,6 +17,8 @@ sudo rpm -Uvh http://repo.varnish-cache.org/redhat/varnish-3.0/el6/x86_64/varnis
 sudo rpm -Uvh http://repo.varnish-cache.org/redhat/varnish-3.0/el6/x86_64/varnish-3.0.3-1.el6.x86_64.rpm
 ```
 
+Varnish is currently running on port 6081 with the admin interface for it on 6082. 
+
 ## Redis Installation
 ```
 sudo yum install redis

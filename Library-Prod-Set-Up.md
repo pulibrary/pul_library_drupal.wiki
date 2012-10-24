@@ -23,3 +23,8 @@ Varnish is currently running on port 6081 with the admin interface for it on 608
 ```
 sudo yum install redis
 ```
+
+## Monit Install
+```
+sudo yum install monit
+```

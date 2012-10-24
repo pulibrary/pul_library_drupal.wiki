@@ -15,3 +15,8 @@ sudo rpm -Uvh http://repo.varnish-cache.org/redhat/varnish-3.0/el6/x86_64/varnis
 sudo rpm -Uvh http://repo.varnish-cache.org/redhat/varnish-3.0/el6/x86_64/varnish-docs-3.0.3-1.el6.x86_64.rpm
 sudo rpm -Uvh http://repo.varnish-cache.org/redhat/varnish-3.0/el6/x86_64/varnish-3.0.3-1.el6.x86_64.rpm
 ```
+
+## Redis Installation
+```
+sudo yum install redis
+```

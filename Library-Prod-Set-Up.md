@@ -22,6 +22,8 @@ sudo rpm -Uvh http://repo.varnish-cache.org/redhat/varnish-3.0/el6/x86_64/varnis
 
 Varnish is currently running on port 6081 with the admin interface for it on 6082. 
 
+Some good ideas on best varnish config practices for Drupal at http://www.lullabot.com/articles/varnish-multiple-web-servers-drupal
+
 ## Redis Installation
 ```
 sudo yum install redis

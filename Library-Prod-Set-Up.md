@@ -9,6 +9,9 @@ Followed Set Up Instructions @ http://www.tecmint.com/install-apache-mysql-php-o
 sudo yum --enablerepo=remi,remi-test install php-mysql php-pgsql php-pecl-mongo php-sqlite php-pecl-memcache php-pecl-memcached php-gd php-mbstring php-mcrypt php-xml php-pecl-apc php-cli php-pear php-pdo php-pecl-apc
 ```
 
+## PHP APC
+See the APC Status at http://library-prod.princeton.edu/apc.php
+
 ## Varnish Installation
 http://www.how2centos.com/install-varnish-centos-6/
 ```
@@ -22,6 +25,11 @@ Varnish is currently running on port 6081 with the admin interface for it on 608
 ## Redis Installation
 ```
 sudo yum install redis
+```
+
+Check the redis Cache hit/miss rate
+```
+redis-cli INFO | grep keyspace_
 ```
 
 ## Monit Install

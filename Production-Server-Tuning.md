@@ -1,9 +1,12 @@
+library-prod.princeton.edu has 8G of memory available to it. 
+
 ## Apache
 
 * gzip compression enabled for most common mime/types with mod_deflate
-* MaxClient Set to 128
+* MaxClients Set to 128
 
 ## PHP
+* in php.ini max memory has been set to 256M
 
 ## MySQL
 
@@ -14,3 +17,6 @@ Check total MySQL DB size
 [PRINCETON\kr2@Library-Prod library]$ sudo du -hs /var/lib/mysql
 164M	/var/lib/mysql
 ```
+
+## Varnish 
+Varnish currently has 1G of memory allocated to it. 

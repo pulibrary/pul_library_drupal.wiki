@@ -17,3 +17,52 @@ keyspace_misses:36365
 
 ## Varnish
 
+Varnish is configured as a reverse proxy cache. Currently is running on port 6081. The varnish admin client runs on port 6082. 
+
+A snapshot of current performance can be found with any of the following commands:
+
+* varnishstat
+* varnishtop
+* varnishhist
+
+### Varnish Admin Client
+
+This allows to interact and reload cache settings by issuing commands directly to varnish. Enter it with the following command run as sudo:
+
+```
+sudo varnishadm -T localhost:6082 -S /etc/varnish/secret
+```
+
+You should see:
+```
+[PRINCETON\kr2@Library-Prod library]$ sudo varnishadm -T localhost:6082 -S /etc/varnish/secret
+[sudo] password for PRINCETON\kr2: 
+200        
+-----------------------------
+Varnish Cache CLI 1.0
+-----------------------------
+Linux,2.6.32-279.2.1.el6.x86_64,x86_64,-sfile,-smalloc,-hcritbit
+
+Type 'help' for command list.
+Type 'quit' to close CLI session.
+```
+
+### Common Varnish Commands 
+Swapping VCL files without clearing cache:
+```
+vcl.list
+vcl.load newvcl /etc/varnish/default.vcl
+vcl.use newvcl
+```
+
+Purging cached pages:
+```
+ban req.url == "/" ## clear site root 
+ban req.http.host ~ drupal.org && req.url == "/"
+ban req.httpd.X-Cache-Tags ~ "node:10,?"
+```
+
+View the current ban list (still fuzzy on what this exactly is):
+```
+ban.list
+```

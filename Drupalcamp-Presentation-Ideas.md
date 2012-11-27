@@ -14,4 +14,6 @@
 
 ## Targeted Search
 
+## Creating an Open Hours calendar
+
 * Integration for internal platforms. 

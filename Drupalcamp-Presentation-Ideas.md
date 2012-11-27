@@ -13,7 +13,9 @@
 ## Editor Workflows
 
 ## Targeted Search
+* Integration for internal platforms. 
 
 ## Creating an Open Hours calendar
-
-* Integration for internal platforms. 
+* FullCalendar
+* Views
+* Pages

@@ -4,8 +4,11 @@ ADD 127.0.0.1 library.local
 
 ## Set up vhost
 1. Turn on name based virtual hosting somewhere in the main apache conf file. In OSX doing this in /etc/apache2/extra/httpd-vhosts.conf is probably easiest. 
+```
 NameVirtualHost *:80
+```
 2. Make a default vhost
+```
 <VirtualHost *:80>
    RewriteEngine On
    SSLEngine Off
@@ -17,7 +20,9 @@ NameVirtualHost *:80
    CustomLog /private/var/log/apache2/access_log combined
    ErrorLog /private/var/log/apache2/error_log
 </VirtualHost>
+```
 3. Make a vhost for your the dev vhost enviornment
+```
 <VirtualHost *:80>
      RewriteEngine On
      SSLEngine Off
@@ -28,4 +33,4 @@ NameVirtualHost *:80
      ErrorLog "/private/var/log/apache2/library-core-error_log"
      CustomLog "/private/var/log/apache2/library-core-access_log" common
 </VirtualHost>
-
+```

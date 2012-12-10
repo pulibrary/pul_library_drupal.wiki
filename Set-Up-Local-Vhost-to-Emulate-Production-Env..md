@@ -1,6 +1,9 @@
 ## alter /etc/hosts
 
-ADD 127.0.0.1 library.local
+ADD the following to /etc/hosts
+```
+127.0.0.1 library.local
+```
 
 ## Set up vhost
 1. Turn on name based virtual hosting somewhere in the main apache conf file. In OSX doing this in /etc/apache2/extra/httpd-vhosts.conf is probably easiest. 

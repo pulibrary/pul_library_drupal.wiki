@@ -18,8 +18,8 @@
 * Responsive Design (Still have to fully take advantage of this)
 * Nodes vs. Taxonomies
 * Panels for Layout
-** Responsive Panels? 
-** Advantages of Panes and Panels
+* Responsive Panels? 
+* Advantages of Panes and Panels
 
 ## Editor Workflows
 * CAS Authentication
@@ -28,11 +28,11 @@
 
 ## Targeted Search
 * An All Search
-** Responsive Challenges for the All Search
+* Responsive Challenges for the All Search
 * Integration with external web services. 
 * Search API Solr and Views Integration
 * Search results in context 
-** Database Search Results
+* * Database Search Results
 
 ## Creating an Open Hours calendar
 * FullCalendar

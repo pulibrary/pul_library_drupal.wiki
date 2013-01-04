@@ -1,4 +1,7 @@
 ## Site Migration 
+* Feeds 
+* Entity Field Query
+* Why not Migrate? Hindsight is 20/20. 
 
 ## Future-Proofing Drupal
 * Entities 

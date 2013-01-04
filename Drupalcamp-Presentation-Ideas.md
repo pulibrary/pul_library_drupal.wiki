@@ -1,7 +1,6 @@
 ## Site Migration 
 
-## Future-Proof Drupal
-
+## Future-Proofing Drupal
 * Entities 
 > I did figure out how to access the entity reference within an entity reference within a node
      I accessed the library entity within the calendar entity from the library hours node, so seems to be right
@@ -9,11 +8,20 @@
 
 * Nodes vs. Taxonomies
 * Panels for Layout
+** Responsive Panels? 
+** Advantages of Panes and Panels
 
 ## Editor Workflows
+* Panels for User Dashboards
+* Permissions management (Still need to think some about how to best maintain this)
 
 ## Targeted Search
-* Integration for internal platforms. 
+* An All Search
+** Responsive Challenges for the All Search
+* Integration with external web services. 
+* Search API Solr and Views Integration
+* Search results in context 
+** Database Search Results
 
 ## Creating an Open Hours calendar
 * FullCalendar

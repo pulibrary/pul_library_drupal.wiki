@@ -1,10 +1,14 @@
 ## Abstract
 ?????????
 
+### Taglines
+* What you prototype will become your site. 
+* Entities, entities, more entities. 
+
 ## Site Migration 
 * Feeds 
-* Entity Field Query
-* Why not Migrate? Hindsight is 20/20. 
+* Entity Field Query to Deal with Complex Mappings
+* Why not Migrate Module? Hindsight is 20/20. 
 
 ## Future-Proofing Drupal
 * Entities 
@@ -18,6 +22,7 @@
 ** Advantages of Panes and Panels
 
 ## Editor Workflows
+* CAS Authentication
 * Panels for User Dashboards
 * Permissions management (Still need to think some about how to best maintain this)
 

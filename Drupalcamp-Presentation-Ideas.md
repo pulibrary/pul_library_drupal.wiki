@@ -1,5 +1,12 @@
 ## Abstract
-?????????
+Princeton University Library is converting our main library presence to Drupal and is looking to use Drupal as our primary web content for future website development. Drupal is also an excellent integration platform for the many non drupal in-house applications the library maintains for search and research resource delivery. We'll talk about:
+
+* Migrating Existing Lamp Applications in Drupal
+* Drupal Calendar Systems
+* Using Panels, Views, Search Api, and Solr to embed contextual search throughout the site
+* How Drupal entities save the day 
+* Future-proofing subsite development (we hope)
+* Responsive Drupal 
 
 ### Taglines
 * What you prototype will become your site. 

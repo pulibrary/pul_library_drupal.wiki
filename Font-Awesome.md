@@ -1,3 +1,11 @@
+To use in css, include the FontAwesome css file.  Then follow how things are done below, but use something like:
+
+li.email:before {  
+  font-family: FontAwesome;  
+  content: \"f003";  
+}  
+
+
 characters needed:
 
 .icon-envelope:before             { content: "\f003"; }  

@@ -1,0 +1,10 @@
+characters needed:
+
+.icon-envelope:before             { content: "\f003"; }
+.icon-time:before                 { content: "\f017"; }
+.icon-book:before                 { content: "\f02d"; }
+.icon-print:before                { content: "\f02f"; }
+.icon-phone:before                { content: "\f095"; }
+.icon-rss:before                  { content: "\f09e"; }
+.icon-mobile-phone:before         { content: "\f10b"; }
+.icon-comment:before              { content: "\f075"; }

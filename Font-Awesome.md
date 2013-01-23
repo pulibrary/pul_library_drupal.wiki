@@ -17,7 +17,8 @@ characters needed:
 .icon-rss:before                  { content: "\f09e"; }  
 .icon-mobile-phone:before         { content: "\f10b"; }  
 .icon-comment:before              { content: "\f075"; }  
-.icon-warning-sign:before         { content: "\f071"; }
-.icon-mobile-phone:before         { content: "\f10b"; }
+.icon-warning-sign:before         { content: "\f071"; }  
+.icon-mobile-phone:before         { content: "\f10b"; }  
+.icon-search:before               { content: "\f002"; }  
 
 

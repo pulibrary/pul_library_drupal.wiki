@@ -20,5 +20,5 @@ characters needed:
 .icon-warning-sign:before         { content: "\f071"; }  
 .icon-mobile-phone:before         { content: "\f10b"; }  
 .icon-search:before               { content: "\f002"; }  
-
-
+.icon-calendar:before             { content: "\f073"; }  
+.icon-map-marker:before           { content: "\f041"; }

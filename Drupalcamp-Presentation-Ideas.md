@@ -19,7 +19,7 @@ Princeton University Library is converting our main library presence to Drupal a
 * Flexibility
 * Many modules serve as replacements for existing one off applications
 * Modularity
-* Share themes and custom code across the directory
+* Share themes and custom code across the library sites
 
 ## Site Migration 
 * Feeds 

@@ -51,7 +51,7 @@ Princeton University Library is converting our main library presence to Drupal a
 * * Database Search Results
 
 ## Creating an Open Hours calendar
-* FullCalendar
+* FullCalendar vs Calendar
 * Views
 * Pages
 

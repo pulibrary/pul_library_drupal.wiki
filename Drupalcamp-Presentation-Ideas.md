@@ -6,11 +6,20 @@ Princeton University Library is converting our main library presence to Drupal a
 * Using Panels, Views, Search Api, and Solr to embed contextual search throughout the site
 * How Drupal entities save the day 
 * Future-proofing subsite development (we hope)
-* Responsive Drupal 
+* Responsive Drupal
+* Omega Theme as a Rapid Prototyping tool
+
+===== End Abstract ==============================
 
 ### Taglines
 * What you prototype will become your site. 
 * Entities, entities, more entities. 
+
+## Why Drupal?
+* Flexibility
+* Many modules serve as replacements for existing one off applications
+* Modularity
+* Share themes and custom code across the directory
 
 ## Site Migration 
 * Feeds 
@@ -45,3 +54,10 @@ Princeton University Library is converting our main library presence to Drupal a
 * FullCalendar
 * Views
 * Pages
+
+## Features
+* When should you featurize something?
+* Stick to your features 
+
+## Staff Profiles
+* Profile two vs. Fields attached to user entities

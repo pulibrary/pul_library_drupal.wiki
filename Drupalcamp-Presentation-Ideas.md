@@ -1,13 +1,13 @@
 ## Abstract
-Princeton University Library is converting our main library presence to Drupal and is looking to use Drupal as our primary web content for future website development. Drupal is also an excellent integration platform for the many non drupal in-house applications the library maintains for search and research resource delivery. We'll talk about:
+Princeton University Library is converting our core library website to Drupal and is planning to use Drupal as our primary platform for future website development. Drupal is also an excellent integration platform for the many non drupal in-house applications the library maintains for search and research resource delivery. We'll talk about:
 
-* Migrating Existing Lamp Applications into Drupal
-* Drupal Calendar Systems
-* Using Panels, Views, Search Api, and Solr to embed contextual search throughout the site
+* Migrating Existing LAMP Applications into Drupal
+* Drupal Calendar Modules: Pros and Cons
+* Using Panels, Views, Search Api, and Solr
 * How Drupal entities save the day 
 * Future-proofing subsite development (we hope)
-* Responsive Drupal
-* Omega Theme as a Rapid Prototyping tool
+* The Omega Theme as a Rapid Prototyping tool
+* Responsive Drupal with Omega Theme
 
 ===== End Abstract ==============================
 

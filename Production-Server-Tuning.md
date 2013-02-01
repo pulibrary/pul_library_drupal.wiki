@@ -19,4 +19,4 @@ Check total MySQL DB size
 ```
 
 ## Varnish 
-Varnish currently has 1G of memory allocated to it. 
+Varnish currently has 2G of memory allocated to it. 

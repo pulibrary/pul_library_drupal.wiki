@@ -12,3 +12,13 @@
 * PUL Collections - pul_collection_taxonomy - tested and working on local, added Tags. Note, one thing I found is in this case a line "include_once 'pul_collection_taxonomy.features.inc';" was missing in the .module file, possibly causing the field groups to not be placed into the db.  I added the line and turned off and then on the feature, and it worked.  Found this to be something oft discussed http://drupal.org/node/1619154  
 * PUL FAQ Topics - pul_faq_topics_taxonomy - tested and working on local.  
 * PUL Hours Calendars - pul_hours_calendar - tested and working on local.
+
+### Content Types
+* PUL Library Hours - contains content type Library Hours, and views Calendar Details and Library Hours (calendar version)  - Not yet working.
+
+### Bundled 
+* Thinking on how this all relates, I think we should bundle views and pages, they typically work off each other, and often we build a view to fit into a page, or use a page to present a view.
+
+## Questions
+* Strongarm seems to appear way to frequently.  Not even sure why or what it would be doing.
+* Figure out how to handle this issue with Field Groups, often they do not come in or are "different" then the original

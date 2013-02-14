@@ -8,6 +8,21 @@
 * Calendar List - Content Pane - Jump menu used to list out the hours calendars and then jump to the relevant taxonomy term Calendar (taxonomy term override)  
 * Date Detail - Content Pane - (calendar tid as a cf) - Does not seem to be in used, disabled. 
 
+## Libraries and Collections - (term)
+* Sticky Menu - Block - Main menu list of libraries and collections  
+* Libraries List Detailed - Page - /libraries/all - used in Pages for /libraries - detailed list of library taxonomy  
+* Collections List Detailed - Page - /collections/all - used in Pages for /collections - detailed list of collection taxonomy  
+* Collection Contact - Page - /collections/%/contacts - (collection tid as a cf) used in Pages for individual collection view, see /collections/holden  
+* Collections Held by Library - Page - /collections/%/held-by - (collection tid as a cf) used in Pages for individual collection view, see /collections/holden - libraries the collection can be found in  
+* Libraries List - Pane - simple list of the libraries as used in /collections  
+* Collections List - Pane - simple list of the collections as used in /libraries    
+
+
+
+
+## Library Information - (term)
+* Location Information Pane - Content Pane - (library tid as a cf) - summary view of basic information - in use with /libraries/firestone 
+
 ## Library Hours (node) (FC Version)
 * Hours Pane - Content Pane - (calendar tid - er - as a cf) - Should have been the month calendar, disabled.  Soon to be deleted.  
 * Single Day Hours - Content Pane - (calendar tid - er - as a cf) - single day view of a specific calendar.  In use by Chat calendar, needs to be replaced.  

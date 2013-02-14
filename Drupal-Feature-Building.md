@@ -19,6 +19,11 @@
 ### Bundled 
 Thinking on how this all relates, I think we should bundle views and pages, they typically work off each other, and often we build a view to fit into a page, or use a page to present a view.  
 * PUL Library Hours Views/Pages- Views Calendar Details and Library Hours (calendar version)  - Not yet working.
+* PUL Libraries and Collections - Bundle of views and pages  (not created yet)
+** View - Library Information - Library Information Pane  
+** View - Libraries and Collections - Several views of the taxonomies, listing out the items, in various ways  
+** Pages - Libraries - /libraries - 9-3 - Uses detailed libraries list view and simple collection list view
+** Pages - Collections - /collections - 9-3 - Uses detailed collections list view and simple library list view
 
 ## Questions
 * Strongarm seems to appear way to frequently.  Not even sure why or what it would be doing.

@@ -1,14 +1,14 @@
-```<?xml version= "1.0"?> 
+```<?xml version= "1.0"?>  
 <locations> 
-  <location> 
-    <name>Library of Congress</name>
-    <description></description>
-    <url>http://www.loc.gov/</url>
-    <phone>202-707-5000</phone>
-  </location>
-  <location>
-    <name>Modo Labs, Inc.</name>
-    <description>Modo Labs provides the premier Mobile-First portal solution and support services to enable universities, enterprises, and hospitals to deliver comprehensive mobile solutions to their communities.</description>
+  <location>  
+    <name>Library of Congress</name>  
+    <description></description>  
+    <url>http://www.loc.gov/</url>  
+    <phone>202-707-5000</phone>  
+  </location>  
+  <location>  
+    <name>Modo Labs, Inc.</name>  
+    <description>Modo Labs provides the premier Mobile-First portal solution and support services to enable universities, enterprises, and hospitals to deliver comprehensive mobile solutions to their communities.</description>  
     <geoloc>
       <lat>42.37361600000000</lat>
       <long>-71.10973299999999</long>

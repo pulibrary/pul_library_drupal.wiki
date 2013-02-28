@@ -8,6 +8,7 @@ LOC  NAME                        LATITUDE  LONGITUDE
      ions Scheide Library
 
 0605 East Asian Library                 40.34673 -74.655259
+0018 East Pyne                 40.348609 -74.65843  
 0616 Engineering Library               40.350268 -74.652827
 0139 Fine Annex (Annex B)               40.345701 -74.652474
 0139 Fine Hall Wing, Lewis Library           40.345701 -74.652474
@@ -24,6 +25,7 @@ LOC  NAME                        LATITUDE  LONGITUDE
 0069 Near East Collections               40.349582 -74.657495
 0069 Papers of Thomas Jefferson            40.349582 -74.657495
 0155 Public Policy Papers               40.349577 -74.652128
+0625 ReCAP                 40.344572 -74.614841  
 0615 Stokes Library for Public and International   40.349194 -74.653644
      Affairs, Population Research Collection
 

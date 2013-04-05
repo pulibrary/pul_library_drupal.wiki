@@ -1,12 +1,14 @@
 ## PHP - MYSQL Install 
 Followed Set Up Instructions @ http://www.tecmint.com/install-apache-mysql-php-on-redhat-centos-fedora/
 
-* Overrode default CentOS PHP in favor of PHP 5.4.8 
-* Overrode default MYSQL in Favor of 5.5.28
+* Overrode default CentOS PHP in favor of PHP 5.4.13 
+* Overrode default MYSQL in Favor of 5.5.30
+
+Note - The remi repo is set to auto-update right now. The PHP 5.4.x series is pretty stable at this point so I think we are okay with auto-updates. 
 
 ### PHP Libs enabled
 ```
-sudo yum --enablerepo=remi,remi-test install php-mysql php-pgsql php-pecl-mongo php-sqlite php-pecl-memcache php-pecl-memcached php-gd php-mbstring php-mcrypt php-xml php-pecl-apc php-cli php-pear php-pdo php-pecl-apc
+sudo yum --enablerepo=remi install php-mysql php-pgsql php-pecl-mongo php-sqlite php-pecl-memcache php-pecl-memcached php-gd php-mbstring php-mcrypt php-xml php-pecl-apc php-cli php-pear php-pdo php-pecl-apc
 ```
 
 ## PHP APC

@@ -3,8 +3,8 @@ Followed Set Up Instructions @ http://www.tecmint.com/install-apache-mysql-php-o
 
 Using http://rpms.famillecollet.com/enterprise/6/remi/x86_64/repoview/
 
-* Overrode default CentOS PHP in favor of PHP 5.4.13 
-* Overrode default MYSQL in Favor of 5.5.30
+* Overrode default CentOS PHP in favor of PHP 5.4.x series 
+* Overrode default MYSQL in Favor of 5.5.x series
 
 Note - The remi repo is set to auto-update right now. The PHP 5.4.x series is pretty stable at this point so I think we are okay with auto-updates. 
 

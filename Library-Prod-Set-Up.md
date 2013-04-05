@@ -1,6 +1,8 @@
 ## PHP - MYSQL Install 
 Followed Set Up Instructions @ http://www.tecmint.com/install-apache-mysql-php-on-redhat-centos-fedora/
 
+Using http://rpms.famillecollet.com/enterprise/6/remi/x86_64/repoview/
+
 * Overrode default CentOS PHP in favor of PHP 5.4.13 
 * Overrode default MYSQL in Favor of 5.5.30
 

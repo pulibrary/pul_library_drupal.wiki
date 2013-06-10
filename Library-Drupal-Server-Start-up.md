@@ -1,13 +1,28 @@
 ## Production Server Startup
 
+### HTTP Info
 http://library-prod.princeton.edu
-
 application root: /var/www/apps/library
 
-Essential Services that should be registered at Startup Time
+Essential Services registered at Startup Time
 * httpd /etc/init.d/httpd start
 * mysql /etc/init.d/mysqld start
 * redis /etc/init.d/redis start
 * solr (via Jetty) /etc/init.d/jetty start
-* varnish /etc/init.d/varnish start
- 
+* varnish /etc/init.d/varnish start 
+
+## Development Server Set-up
+http://library-dev.princeton.edu
+
+### HTTPD Info
+* http://library-dev.princeton - application root: /var/www/html
+* http://library-test.princeton.edu - application root: /var/www/apps/library-test
+* http://library-stage.princeton.edu - application root: /var/www/apps/library-stage
+
+Essential Services registered at Startup Time
+* httpd /etc/init.d/httpd start
+* mysql /etc/init.d/mysqld start
+* redis /etc/init.d/redis start
+* solr (via Jetty) /etc/init.d/jetty start
+
+

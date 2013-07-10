@@ -37,3 +37,14 @@ NameVirtualHost *:80
      CustomLog "/private/var/log/apache2/library-core-access_log" common
 </VirtualHost>
 ```
+
+## Ignore SSL forcing on local env
+
+Add your local env server name as a ! condition in the .htaccess rules pushing the admin and user paths to SSL
+```
+  # send certain traffic to https
+  RewriteCond %{SERVER_PORT} 80 
+  RewriteCond %{REQUEST_URI} admin|user
+  RewriteCond %{SERVER_NAME} !library.local
+  RewriteRule ^(.*)$ https://%{SERVER_NAME}/$1 [R,L]
+```

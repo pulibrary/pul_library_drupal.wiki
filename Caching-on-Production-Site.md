@@ -1,13 +1,13 @@
 ## Cold Stop full Cache Flush 
 
 ```
-> sudo /etc/ini.d/varnish stop
+> sudo /etc/init.d/varnish stop
 > sudo su - drupal
 > cd /var/www/library
 > drush cc # option 1   # this will be the slowest
 > exit
 > redis-cli flushall
-> sudo /etc/init.d/http restart
+> sudo /etc/init.d/httpd restart
 > sudo /etc/init.d/varnish start
 ```
 

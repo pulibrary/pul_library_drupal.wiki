@@ -1,3 +1,15 @@
+## Cold Stop full Cache Flush 
+
+```
+> sudo /etc/ini.d/varnish stop
+> sudo su - drupal
+> cd /var/www/library
+> drush cc # option 1 
+> exit
+> redis-cli flushall
+> sudo /etc/init.d/http restart
+```
+
 ## Redis
 Redis is being used as the caching daemon for the production drupal site using the "predis" client stored is sites/all/libraries/predis https://github.com/nrk/predis. Redis runs on port 6379. That is the default port for redis.
 

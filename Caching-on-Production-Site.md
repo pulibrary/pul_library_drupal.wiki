@@ -17,7 +17,7 @@
 > cd /var/www/library
 > drush cc # option 1   # this will be the slowest
 > exit
-> /etc/ini.d/varnish restart
+> /etc/init.d/varnish restart
 ```
 
 ## Redis

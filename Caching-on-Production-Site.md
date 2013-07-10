@@ -17,7 +17,7 @@
 > cd /var/www/library
 > drush cc # option 1   # this will be the slowest
 > exit
-> /etc/init.d/varnish restart
+> sudo /etc/init.d/varnish restart
 ```
 ## Prime Cache
 * Top 500 will run for about 10 minutes
@@ -35,6 +35,7 @@
 ## For all DB Resource Pages
 > cat resource_list.txt | sh binge_and_purge.sh
 ```
+
 ## Redis
 Redis is being used as the caching daemon for the production drupal site using the "predis" client stored is sites/all/libraries/predis https://github.com/nrk/predis. Redis runs on port 6379. That is the default port for redis.
 

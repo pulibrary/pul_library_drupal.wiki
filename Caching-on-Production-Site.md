@@ -19,7 +19,20 @@
 > exit
 > /etc/init.d/varnish restart
 ```
+## Prime Cache
+```
+sudo su - drupal
+cd /var/www/cacheprimer
+## For the top "500" URLs
+cat library_core_urls.txt | sh binge.sh
+## For all DB Resource Pages
+cat resource_list.txt | sh binge.sh
 
+# To first Purge the cache then binge run the following
+cat library_core_urls.txt | sh binge_and_purge.sh
+## For all DB Resource Pages
+cat resource_list.txt | sh binge_and_purge.sh
+```
 ## Redis
 Redis is being used as the caching daemon for the production drupal site using the "predis" client stored is sites/all/libraries/predis https://github.com/nrk/predis. Redis runs on port 6379. That is the default port for redis.
 

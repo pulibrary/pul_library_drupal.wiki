@@ -1,18 +1,18 @@
 Note all of this should be automated just sketching out the steps
 
+## On Production  Server
+
+```
+> drush @prod sql-dump > YYYY.MM.DD.prod.sql
+> tar -cf files.prod.2013.01.31.tar files/
+```
 ## On Staging Server
 
 ```
-> drush @stage sql-dump > YYYY.MM.DD.staging.sql
-> tar -cf files.stage.2013.01.31.tar files/
-```
-## On Production Server
-
-```
-> cd /var/www/apps/library
-> drush sql-dump > ~/librarybeta.2013.01.31.sql
+> cd /var/www/apps/library-stage
+> drush sql-dump > ~/library.stage.2013.01.31.sql
 > drush sql-drop
-> drush sqlc < YYYY.MM.DD.sql
+> drush sqlc < YYYY.MM.DD.sql # from prod server above
 ```
 ### clear redis
 

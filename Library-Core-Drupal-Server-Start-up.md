@@ -1,11 +1,11 @@
 ## Production Server Startup
 
-### HTTP Info
-hostname: library-prod.princeton.edu
-url: http://library.princeton.edu/
-Drupal application root: /var/www/apps/library
+### HTTP Server General Info
+* hostname: library-prod.princeton.edu
+* url: http://library.princeton.edu/
+* Drupal application root: /var/www/apps/library
 
-Essential Services registered at Startup Time
+### Essential Services registered at Startup Time
 * httpd /etc/init.d/httpd start
 * mysql /etc/init.d/mysqld start
 * redis /etc/init.d/redis start

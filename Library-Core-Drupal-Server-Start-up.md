@@ -20,6 +20,7 @@ http://library-dev.princeton.edu
 * http://library-stage.princeton.edu - application root: /var/www/apps/library-stage
 
 Essential Services registered at Startup Time
+* Varnish /etc/init.d/httpd start
 * httpd /etc/init.d/httpd start
 * mysql /etc/init.d/mysqld start
 * redis /etc/init.d/redis start

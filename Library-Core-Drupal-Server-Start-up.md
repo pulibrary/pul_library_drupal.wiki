@@ -1,8 +1,9 @@
 ## Production Server Startup
 
 ### HTTP Info
-http://library-prod.princeton.edu
-application root: /var/www/apps/library
+hostname: library-prod.princeton.edu
+url: http://library.princeton.edu/
+Drupal application root: /var/www/apps/library
 
 Essential Services registered at Startup Time
 * httpd /etc/init.d/httpd start

@@ -4,6 +4,7 @@
 * hostname: library-prod.princeton.edu
 * url: http://library.princeton.edu/
 * Drupal application root: /var/www/apps/library
+* "Searchit" web service application root: /var/www/apps/searchit (this directory contains an instance of https://github.com/pulibrary/discoveryutils) 
 
 ### Essential Services registered at Startup Time
 * httpd /etc/init.d/httpd start
@@ -26,5 +27,4 @@ Essential Services registered at Startup Time
 * mysql /etc/init.d/mysqld start
 * redis /etc/init.d/redis start
 * solr (via Jetty) /etc/init.d/jetty start
-
 

@@ -5,7 +5,7 @@
 5. The OSX apache is a bit funky about permissions so it’s best to create a virtual host in /etc/apache2/extra/httpd-vhosts.conf. (see vhosts code example below this list)
 6. Add the name of the localhost you want to use to the /etc/hosts file
 7. Run “brew install drush” to get Drupal’s command line utilities. 
-8. I usually install mysql through home-brew as well. 
+8. I usually [install mysql through home-brew](http://benjsicam.me/blog/how-to-install-mysql-on-mac-os-x-using-homebrew-tutorial/) as well. 
 9. Install drupal to a directory and make sure the virtual host definition reflects the root directory of the drupal install 
 
 Vhosts example:

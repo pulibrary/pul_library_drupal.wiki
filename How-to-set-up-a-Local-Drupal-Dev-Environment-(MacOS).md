@@ -38,3 +38,4 @@ NameVirtualHost *:80
     </Directory>
 </Virtualhost>
 ```
+10. Enter the local hostname from your vhost in /etc/hosts so you serve the application up. 

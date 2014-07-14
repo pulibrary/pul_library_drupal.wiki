@@ -1,3 +1,5 @@
+Before doing all this OSX 10.9 users should make sure Max OSX Developer's tools are Installed. 
+
 1. Install Homebrew http://brew.sh/
 2. Add this formula to Homebrew: https://github.com/josegonzalez/homebrew-php, see the installation section.
 3. Use PHP 5.4 since 5.3 is soon to be deprecated. “brew install php54” 
@@ -39,3 +41,9 @@ NameVirtualHost *:80
     </Directory>
 </Virtualhost>
 ``` 
+
+## Solr Installation
+
+Most Drupal sites will want to use solr to index site content.
+
+1. TBD

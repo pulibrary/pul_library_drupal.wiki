@@ -1,0 +1,1 @@
+Explain drupal_set_permissions.sh

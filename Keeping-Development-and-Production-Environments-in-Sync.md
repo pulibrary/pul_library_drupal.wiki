@@ -75,7 +75,7 @@ $aliases['liblocal'] = array(
 ## Keeping the database in sync
 
 >  drush sql-sync @libraryprod @liblocal
-Output should be
+
 ```
 You will destroy data in library_prod and replace with data from library-prod.princeton.edu/library_prod.
 
@@ -87,7 +87,7 @@ Do you really want to continue? (y/n): y
 ## Keeping the file system in sync
 
 > drush rsync @libraryprod:%files/ @liblocal:%files
-Output should be
+
 ```
 You will destroy data from /Users/kevinreiss/Projects/librarycore/pul_library_drupal/sites/default/files and replace with data from drupal@library-prod.princeton.edu:/var/www/apps/library/sites/default/files/
 Do you really want to continue? (y/n): y

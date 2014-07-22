@@ -74,9 +74,10 @@ $aliases['liblocal'] = array(
 
 ## Keeping the database in sync
 
->  drush sql-sync @libraryprod @liblocal
+Run the following sql-sync command that pulls the production database down to your local environment. All data in your local environment will be overwritten. 
 
 ```
+>  drush sql-sync @libraryprod @liblocal
 You will destroy data in library_prod and replace with data from library-prod.princeton.edu/library_prod.
 
 You might want to make a backup first, using the sql-dump command.
@@ -86,9 +87,10 @@ Do you really want to continue? (y/n): y
 
 ## Keeping the file system in sync
 
-> drush rsync @libraryprod:%files/ @liblocal:%files
+Run the following rsync command referencing the sites/default/files directory of each site. All files in your local environment will be overwritten. 
 
 ```
+> drush rsync @libraryprod:%files/ @liblocal:%files
 You will destroy data from /Users/kevinreiss/Projects/librarycore/pul_library_drupal/sites/default/files and replace with data from drupal@library-prod.princeton.edu:/var/www/apps/library/sites/default/files/
 Do you really want to continue? (y/n): y
 ```

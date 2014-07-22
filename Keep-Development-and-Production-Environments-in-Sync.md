@@ -4,10 +4,73 @@ Generally you wish to clone the Drupal database and site asset files from the pr
 
 In this case we'll do a production alias called "libraryprod" and local development alias called "liblocal". These should be recorded in a file called "aliases.drushrc.php" in your $HOME/.drush directory.
 
-### libraryprod (includes a reference an SSH keypair registered as an authorized key on the production server)
+### libraryprod 
+(includes a reference an SSH keypair registered as an authorized key on the production server)
+```
+$aliases['libraryprod']  = array(
+  'uri' => 'http://library.princeton.edu',
+  'root' => '/var/www/apps/library',
+  'remote-host' => 'library-prod.princeton.edu',
+  'remote-user' => 'drupal',
+  'ssh-options' => '-o PasswordAuthentication=no -i /Users/kevinreiss/.ssh/my_private_ssh_key',
+  'path-aliases' => array(
+    '%dump-dir' => '/var/www/backups/prod/',
+    '%dump' => '/var/www/backups/prod_sql_sync_dump.sql',
+    '%sites' => '/var/www/apps/library/sites/',
+    '%files' => 'sites/default/files',
+  ),
+   'databases' =>
+      array (
+        'default' =>
+        array (
+          'default' =>
+          array (
+            'driver' => 'mysql',
+            'username' => 'library_prod',
+            'password' => 'db-password',
+            'port' => '3306',
+            'host' => 'localhost',
+            'database' => 'library_prod',
+          ),
+       ),
+     ),
+  'command-specific' => array (
+    'sql-sync' => array (
+      'simulate' => '1',
+    ),
+    'rsync' => array (
+      'simulate' => '0',
+    ),
+  ),
+);
+```
 
-### liblocal (your local development site)
-
+### liblocal 
+(your local development site)
+```
+$aliases['liblocal'] = array(
+  'root' => '/Users/kevinreiss/Projects/librarycore/pul_library_drupal',
+  'uri' => 'http://liblocal.princeton.edu',
+  'path-aliases' => array(
+    '%dump-dir' => '/Users/KevinReiss/Projects/librarycore',
+    '%dump' => '/Users/KevinReiss/Projects/librarycore/sql_sync_dump.sql',
+    '%sites' => '/Users/KevinReiss/Projects/librarycore/pul_library_drupal/sites/',
+    '%files' => 'sites/default/files',
+  ),
+  'command-specific' => array (
+    'sql-sync' => array (
+      'simulate' => '0',
+      'structure-tables' => array(
+        'custom' => array('cache', 'cache_filter', 'cache_menu', 'cache_page', 'history', 'watchdog'),
+      ),
+    ),
+    'rsync' => array (
+      'simulate' => '0',
+      'mode' => 'rlptDz',
+    ),
+  ),
+);
+```
 ## Keeping the database in sync
 
 >  drush sql-sync @libraryprod @liblocal

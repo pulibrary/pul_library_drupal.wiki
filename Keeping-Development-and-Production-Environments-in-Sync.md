@@ -71,12 +71,12 @@ $aliases['liblocal'] = array(
   ),
 );
 ```
+
 ## Keeping the database in sync
 
 >  drush sql-sync @libraryprod @liblocal
 Output should be
 ```
-
 You will destroy data in library_prod and replace with data from library-prod.princeton.edu/library_prod.
 
 You might want to make a backup first, using the sql-dump command.

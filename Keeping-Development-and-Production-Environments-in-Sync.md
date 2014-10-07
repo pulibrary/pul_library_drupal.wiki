@@ -45,6 +45,86 @@ $aliases['libraryprod']  = array(
 );
 ```
 
+### librarystage
+```
+$aliases['librarystage']  = array(
+  'uri' => 'http://library-stage.princeton.edu',
+  'root' => '/var/www/apps/library-stage',
+  'remote-host' => 'library-dev.princeton.edu',
+  'remote-user' => 'drupal',
+  'ssh-options' => '-o PasswordAuthentication=no -i /Users/my-username-/.ssh/drupal_library_stage',
+  'path-aliases' => array(
+    '%dump-dir' => '/var/www/backups/stage/',
+    '%dump' => '/var/www/backups/stage_sql_sync_dump.sql',
+    '%sites' => '/var/www/apps/library-stage/sites/',
+    '%files' => 'sites/default/files',
+  ),
+   'databases' =>
+      array (
+        'default' =>
+        array (
+          'default' =>
+          array (
+            'driver' => 'mysql',
+            'username' => 'db_user',
+            'password' => 'db_password',
+            'port' => '3306',
+            'host' => 'localhost',
+            'database' => 'library_stage',
+          ),
+       ),
+     ),
+  'command-specific' => array (
+    'sql-sync' => array (
+      'simulate' => '0',
+    ),
+    'rsync' => array (
+      'simulate' => '0',
+    ),
+  ),
+);
+```
+
+### librarytest
+```
+$aliases['librarytest']  = array(
+  'uri' => 'http://library-test.princeton.edu',
+  'root' => '/var/www/apps/library-test',
+  'remote-host' => 'library-dev.princeton.edu',
+  'remote-user' => 'drupal',
+  'ssh-options' => '-o PasswordAuthentication=no -i /Users/my-username/.ssh/drupal_library_stage',
+  'path-aliases' => array(
+    '%dump-dir' => '/var/www/backups/test/',
+    '%dump' => '/var/www/backups/test_sql_sync_dump.sql',
+    '%sites' => '/var/www/apps/library-test/sites/',
+    '%files' => 'sites/default/files',
+  ),
+   'databases' =>
+      array (
+        'default' =>
+        array (
+          'default' =>
+          array (
+            'driver' => 'mysql',
+            'username' => 'db-user',
+            'password' => 'db-password',
+            'port' => '3306',
+            'host' => 'localhost',
+            'database' => 'library_test',
+          ),
+       ),
+     ),
+  'command-specific' => array (
+    'sql-sync' => array (
+      'simulate' => '0',
+    ),
+    'rsync' => array (
+      'simulate' => '0',
+    ),
+  ),
+);
+```
+
 ### liblocal 
 (your local development site)
 ```

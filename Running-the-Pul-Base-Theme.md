@@ -1,1 +1,1 @@
-pul_base is an (omega 4 subtheme)[https://www.drupal.org/project/omega]. 
+pul_base is an [Omega 4 Subtheme](http://drupal.org/project/omega). 

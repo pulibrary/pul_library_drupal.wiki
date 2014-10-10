@@ -7,7 +7,7 @@
 5. As Drupal user in /var/www/apps/library-stage run ```> git fetch```
 5. As Drupal user in /var/www/apps/library-stage run ```> git pull origin master```
 6. As Drupal user run ```> drush updatedb```
-7. As Drupal user run ```> drush @stage cc``` and flush all caches
+7. As Drupal user run ```> drush @stage cc all``` and flush all caches
 8. As system user restart apache ```> sudo /etc/init.d/httpd restart```
 9. Make sure site turns over.
 10. As Drupal user run any module installations, feature-reverts needed by the update

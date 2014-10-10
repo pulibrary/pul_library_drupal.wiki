@@ -2,8 +2,8 @@
 1. Login as drupal user ```> ssh librarystage```
 2. In another terminal Login as systems users ```> ssh systems@library-dev```
 3. As Drupal user ```> cd /var/www/apps/library-stage```
-4. As Drupal user ```> drush sql-sync --no-cache @libraryprod @stage```
 4. As systems stop apache server ```> sudo /etc/init.d/httpd stop```
+4. As Drupal user ```> drush sql-sync --no-cache @libraryprod @stage```
 5. As Drupal user in /var/www/apps/library-stage run ```> git fetch```
 5. As Drupal user in /var/www/apps/library-stage run ```> git pull origin master```
 6. As Drupal user run ```> drush updatedb```

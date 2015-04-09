@@ -2,9 +2,9 @@
 1. Login as drupal user ```> ssh librarystage```
 2. In another terminal Login as systems users ```> ssh systems@library-dev```
 3. As Drupal user ```> cd /var/www/apps/library-stage```
-4. As systems stop apache server ```> sudo /etc/init.d/httpd stop```
-5. As Drupal user ```> redis-cli flushall```
 6. As Drupal user ```> drush @stage cc all```
+5. As Drupal user ```> redis-cli flushall```
+4. As systems stop apache server ```> sudo /etc/init.d/httpd stop```
 7. As Drupal user ```> drush sql-sync --no-cache @libraryprod @stage```
 8. As Drupal user ```> drush rsync @libraryprod:%files/ @stage:%files```
 9. As Drupal user in /var/www/apps/library-stage run ```> git fetch```

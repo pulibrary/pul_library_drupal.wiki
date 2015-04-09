@@ -104,3 +104,14 @@ View the current ban list (still fuzzy on what this exactly is):
 ```
 ban.list
 ```
+
+## Purging Specific URLs from Varnish
+
+Varnish supports the http PURGE method as means to remove specific URLs from the cache. You can only run this on the server where Varnish is running at the moment. Example:
+
+```
+curl -XPURGE http://library.princeton.edu/
+curl -XPURGE http://library.princeton.edu/find/databases
+```
+
+If you need to flush patterns you will need to use the varnishadm client. This works only for specific URLs. 

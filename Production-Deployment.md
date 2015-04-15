@@ -1,5 +1,5 @@
 ## Staging
-1. Login as drupal user ```> ssh librarystage```
+1. Login as drupal user ```> ssh drupal_librarystage```
 2. In another terminal Login as systems users ```> ssh systems@library-dev```
 3. As Drupal user ```> cd /var/www/apps/library-stage```
 6. As Drupal user ```> drush @stage cc all```

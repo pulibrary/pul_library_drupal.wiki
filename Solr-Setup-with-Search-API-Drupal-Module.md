@@ -21,14 +21,15 @@
 ```
 
 ## Copy Drupal Search API Solr Schema to Solr Core Conf
+
 1. Search API module consists of various submodules. You will find the current recommended solr conf in 
 the "search_api_solr" module directory. Change to {DRUPAL_ROOT}/sites/all/modules/search_api_solr/solr-conf/4.x. 
 2. Copy all files in that directory to {solr_install}/example/solr/sapilibrary-stage/conf/
-## Start Solr
-The {solr_install} directory on PUL servers is typically ```/opt/solr/```
 
-1. Cd to {solr_install}/example
-2. Run ```java -jar start.jar``` Solr should turn over.
+FYI: The {solr_install} directory on PUL servers is typically ```/opt/solr/```.
+
+## Start Solr
+To restart Solr, all that is needed is: ```sudo service jetty start```
 
 ## Check Index Status With Drush
 1. cd {DRUPAL_ROOT}

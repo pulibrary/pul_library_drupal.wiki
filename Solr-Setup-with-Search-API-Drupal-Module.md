@@ -21,6 +21,7 @@
 ```
 
 ## Copy Drupal Search API Solr Schema to Solr Core Conf
+The {solr_install} directory on PUL servers is typically ```/opt/solr/```
 1. Search API module consists of various submodules. You will find the current recommended solr conf in 
 the "search_api_solr" module directory. Change to {DRUPAL_ROOT}/sites/all/modules/search_api_solr/solr-conf/4.x. 
 2. Copy all files in that directory to {solr_install}/example/solr/sapilibrary-stage/conf/

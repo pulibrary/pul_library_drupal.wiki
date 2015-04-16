@@ -1,3 +1,5 @@
+This caching strategy is in place for both library-prod and library-dev. http://library.princeton.edu, http://library-stage.princeton.edu, and http://library-test.princeton.edu are running behind varnish. 
+
 ## Cold Stop full Cache Flush 
 
 ```

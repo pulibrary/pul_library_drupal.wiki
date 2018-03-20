@@ -8,10 +8,6 @@ If the repository covers multiple parts, this is how we designate where the issu
 
 Issues that make the product feel broken. High priority, especially if its present in production.
 
-## Mindless
-
-Converting measurements, reorganizing folder structure, and other necessary (but less impactful) tasks.
-
 ## Experience
 
 Affect user’s comprehension, or overall enjoyment of the product. These can be both opportunities and “UX bugs”.
@@ -19,6 +15,10 @@ Affect user’s comprehension, or overall enjoyment of the product. These can be
 ## Environment
 
 Server environment. With good QA, you’ll identify issues on test and staging deployments.
+
+## Mindless
+
+Converting measurements, reorganizing folder structure, and other necessary (but less impactful) tasks.
 
 ## Feedback
 

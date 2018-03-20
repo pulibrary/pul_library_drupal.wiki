@@ -43,8 +43,9 @@ Brand new functionality. New pages, workflows, endpoints, etc.
 * `migration`
 ## Pending
 
-Taking action, but need a few things to happen first. A feature that needs dependencies merged, or a bug that needs further data.
+Taking action, but need a few things to happen first. A feature that needs dependencies merged, a bug that needs further data, an issue with a possible solution, or an issue actively being worked on.
 * `consumable`
+* `in progress`
 ## Inactive
 
 No action needed or possible. The issue is either fixed, addressed better by other issues, or just out of product scope.

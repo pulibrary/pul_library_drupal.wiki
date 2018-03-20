@@ -1,8 +1,8 @@
 Inspired by [this blog post](https://robinpowered.com/blog/best-practice-system-for-organizing-and-tagging-github-issues/) and [this implementation](https://github.com/Snugug/gulp-armadillo/wiki/Label-Style-Guide), we will attempt to organize our GitHub issues with consistent labels. 
 
-## Platform / Section
+## Section
 
-If the repository covers multiple parts, this is how we designate where the issue lives. (i.e. iOS and Android for cross-platform tablet app).
+If the repository covers multiple parts, this is how we designate where the issue lives. (e.g. Sass, JavaScript, Server, etc.).
 
 ## Problems
 
@@ -39,5 +39,3 @@ Taking action, but need a few things to happen first. A feature that needs depen
 ## Inactive
 
 No action needed or possible. The issue is either fixed, addressed better by other issues, or just out of product scope.
-
-## Epic

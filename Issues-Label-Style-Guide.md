@@ -5,26 +5,28 @@ Inspired by [this blog post](https://robinpowered.com/blog/best-practice-system-
 If the repository covers multiple parts, this is how we designate where the issue lives. (e.g. Sass, JavaScript, Server, etc.).
 * `all search`
 * `panels`
+* `server`
 ## Problems
 
 Issues that make the product feel broken. High priority, especially if its present in production.
-* `a11y`
 * `bug`
 * `security`
 ## Experience
 
 Affect user’s comprehension, or overall enjoyment of the product. These can be both opportunities and “UX bugs”.
+* `accessibility`
 * `content`
-* `design`
 * `responsive`
+* `user experience`
+* `visual design`
 ## Environment
 
 Server environment. With good QA, you’ll identify issues on test and staging deployments.
-* `server`
+
 ## Mindless
 
 Converting measurements, reorganizing folder structure, and other necessary (but less impactful) tasks.
-
+* `cleanup`
 ## Feedback
 
 Requires further conversation to figure out the action steps. Most feature ideas start here.
@@ -38,6 +40,7 @@ Iterations on existing features or infrastructure. Generally these update speed,
 
 Brand new functionality. New pages, workflows, endpoints, etc.
 * `feature`
+* `migration`
 ## Pending
 
 Taking action, but need a few things to happen first. A feature that needs dependencies merged, or a bug that needs further data.
@@ -50,11 +53,10 @@ No action needed or possible. The issue is either fixed, addressed better by oth
 * `on hold`
 * `won't fix`
 ## Epic
-Self-explanatory.
+Impactful changes that require a great deal of planning, time, and effort.
 * `epic`
 ## Current labels not included under these categories
 * dmg feature
 * drupal features
-* migration issue
 
 

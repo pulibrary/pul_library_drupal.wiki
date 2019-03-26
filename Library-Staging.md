@@ -26,3 +26,14 @@ sudo nano /etc/drushlibrary.aliases.drushrc.php
 Search API settings for Search API Library Staging:
 
 **Solr path:** `/solr/drupal`
+
+
+***
+
+## Accessing Admin UI
+
+The ca-certificate paths entered into production are different than on staging so you will have to log in via drush.
+
+```
+drush uli yournetid
+```

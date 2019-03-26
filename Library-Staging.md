@@ -1,6 +1,6 @@
 # Library Staging
 
-A new server provisioned via Ansible.
+A new server provisioned via Ansible: https://library-staging.princeton.edu
 
 ## SSH
 

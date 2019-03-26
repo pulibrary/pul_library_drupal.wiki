@@ -5,6 +5,7 @@ A new server provisioned via Ansible: https://library-staging.princeton.edu
 For the machine to access your local ssh keys, you have to include the `-A` flag. This is useful for running `drush sql-sync` and working with git.
 ```
 ssh -A deploy@library-staging1.princeton.edu
+cd /var/www/drupal
 ```
 
 ## Syncing Production DB to Staging

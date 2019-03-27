@@ -25,7 +25,8 @@ sudo nano /etc/drushlibrary.aliases.drushrc.php
 
 Search API settings for Search API Library Staging:
 
-**Solr path:** `/solr/drupal`
+**Solr server:** `http://lib-solr.princeton.edu:8983`
+**Solr path:** `/solr/libwww-staging`
 
 
 ***

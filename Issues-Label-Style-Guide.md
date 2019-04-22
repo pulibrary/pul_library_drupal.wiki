@@ -38,9 +38,10 @@ Iterations on existing features or infrastructure. Generally these update speed,
 * `optimization`
 ## Additions
 
-Brand new functionality. New pages, workflows, endpoints, etc.
+Brand new functionality. New pages, workflows, endpoints, etc. Color: #b4e051;
 * `feature`
 * `migration`
+* `models`
 ## Pending
 
 Taking action, but need a few things to happen first. A feature that needs dependencies merged, a bug that needs further data, an issue with a possible solution, or an issue actively being worked on.

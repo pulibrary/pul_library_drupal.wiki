@@ -26,3 +26,8 @@
    git commit -m "Updated <feature machine name>"
    ```
 
+1. Do a final feature list to be certain you have all the updates and push the branch up to github
+   ```
+   lando drush fl
+   git push origin update_features<date>
+   ```

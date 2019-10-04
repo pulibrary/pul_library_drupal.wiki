@@ -13,7 +13,7 @@
    git checkout -b update_features<date>
    lando drush fl
    ```
-
+    ![Output from drush FL command](https://user-images.githubusercontent.com/1599081/66215849-607e1480-e692-11e9-84ad-b44085373223.png)
 1. For each feature that has been overridden (see image above)
    ```
    lando drush fd <feature machine name>

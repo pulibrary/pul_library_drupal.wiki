@@ -10,5 +10,19 @@
 1. List all the features
    Look for all overridden or needs review features
    ```
+   git checkout -b update_features<date>
    lando drush fl
    ```
+
+1. For each feature that has been overridden (see image above)
+   ```
+   lando drush fd <feature machine name>
+   ```
+   check to be certain the change is wanted
+
+   ```
+   lando drush fu <feature machine name> -y
+   git add sites/all
+   git commit -m "Updated <feature machine name>"
+   ```
+

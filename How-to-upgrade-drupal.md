@@ -3,7 +3,7 @@
 1. start lando
 ```
 lando start
-``
+```
 
 Update core and any modules that are behind
 1.  Pull latest database from prod

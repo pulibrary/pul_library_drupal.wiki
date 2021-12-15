@@ -2,8 +2,9 @@
 There are three main reasons the library site will go down 
    1. Apache Errors: See [Apache Debugging](#apache-debugging)
    2. Postgres Errors: See [MariaDB Debugging](#mariadb-debugging)
-   3. Solr: See [Solr Debugging](#solr-debugging)
-1. [Viewing the Load Balancer](https://github.com/pulibrary/bibdata/wiki/Trouble-Shooting-Bibdata#viewing-the-load-balancer) can also help to diagnose issues
+   3. Solr: See [Solr Debugging](#solr-debugging) (note this is unlikely to bring the entire site down)
+
+[Viewing the Load Balancer](https://github.com/pulibrary/bibdata/wiki/Trouble-Shooting-Bibdata#viewing-the-load-balancer) can also help to diagnose some issues.
 
 ## Apache Debugging
 Please log into the library servers library-prod1, library-prod3, and library-prod4 to check the apache server

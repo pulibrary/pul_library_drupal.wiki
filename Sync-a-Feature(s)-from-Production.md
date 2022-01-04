@@ -5,6 +5,7 @@
    ```
    lando drush sql-drop -y
    lando db-import dump.sql
+   lando drush cc all
    ```
 
 1. List all the features

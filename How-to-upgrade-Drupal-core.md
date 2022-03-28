@@ -8,7 +8,8 @@
    Update core and any modules that are behind
 1. Pull latest database from prod
    ```
-   lando drush @librarymain.prod sql-dump --result-file=/tmp/dump.sql; scp pulsys@library-prod3:/tmp/dump.sql .
+   lando drush @librarymain.prod sql-dump --result-file=/tmp/dump.sql; 
+   scp pulsys@library-prod3:/tmp/dump.sql .;
    lando db-import dump.sql
    ```
 

@@ -1,5 +1,5 @@
 1. Load the production database locally
-   `lando drush @librarymain.prod sql-dump --result-file=/tmp/dump.sql; scp pulsys@library:/tmp/dump.sql .`
+   `lando drush @librarymain.prod sql-dump --result-file=/tmp/dump.sql; scp pulsys@library-prod1:/tmp/dump.sql .`
 
 1. import the production database locally
    ```

@@ -9,7 +9,7 @@
 1. Pull latest database from prod
    ```
    lando drush @librarymain.prod sql-dump --result-file=/tmp/dump.sql; 
-   scp pulsys@library-prod3:/tmp/dump.sql .;
+   scp pulsys@library-prod1:/tmp/dump.sql .;
    lando db-import dump.sql
    lando drush vset --exact file_temporary_path /tmp
    ```

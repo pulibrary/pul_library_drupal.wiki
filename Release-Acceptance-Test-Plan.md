@@ -1,4 +1,5 @@
-* Load the Homepage
+* Deploy the branch you want to deploy to the staging environment. 
+* Load the Homepage: https://library-staging.princeton.edu/
 * Run an "all" search. https://library-staging.princeton.edu/find/all/cats. Look for any 500 errors on the browser console from the discovery utils application with the URL base of: https://library-staging.princeton.edu/utils/. If you see one check the web logs for errors from that application. 
 * Check the databases A to Z page: https://library-staging.princeton.edu/research/databases, browse the letters, if you see results it means the Drupal "views" module is working.
 * Check an individual database page: https://library-staging.princeton.edu/resource/11734. Click the access resource button. If this is working you should be forced to login via EZproxy or if you have an active SSO you should see a vendor webpage with a URL that includes the ezproxy information. For this resource that is: https://www-proquest-com.ezproxy.princeton.edu/socialsciences/advanced?accountid=13314.  

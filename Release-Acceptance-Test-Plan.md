@@ -6,7 +6,9 @@
 * Run a database search from ttps://library-staging.princeton.edu/research/databases. If you see results https://library-staging.princeton.edu/research/databases/search/science it means Drupal's solr search integration is working. 
 * Test a webform: https://library-staging.princeton.edu/ask-us. If it submits without error webforms with email submissions are working.
 * Test a branch landing page: https://library.princeton.edu/lewis.
-* Check the general status report at https://library-staging.princeton.edu/admin/reports/status. Look for any red error rows to investigate further. 
+* Log in to the site as an administrator
+* Check the general status report at https://library-staging.princeton.edu/admin/reports/status. Look for any red error rows to investigate further.
+* Edit a record. Visit https://library-staging.princeton.edu/admin/content. Select a "basic page" content type to edit. Make an edit in the main html body section of the record. Save the record. Remove your change, save the record again.
 
 
 If you encounter any error messages testing the above pages consult the watchdog log at: https://library-staging.princeton.edu/admin/reports/dblog. Filter to just "errors"

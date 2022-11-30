@@ -7,8 +7,16 @@
 * Test a webform: https://library-staging.princeton.edu/ask-us. If it submits without error webforms with email submissions are working.
 * Test a branch landing page: https://library.princeton.edu/lewis.
 * Log in to the site as an administrator
-* Check the general status report at https://library-staging.princeton.edu/admin/reports/status. Look for any red error rows to investigate further.
+* Check the general status report at https://library-staging.princeton.edu/admin/reports/status. Look for any red error rows to investigate further. 
+* * Check the version of PHP
+* * Check to make sure that the application is connecting to solr.
 * Edit a record. Visit https://library-staging.princeton.edu/admin/content. Select a "basic page" content type to edit. Make an edit in the main html body section of the record. Save the record. Remove your change, save the record again.
+* Add an image to a record. Visit a content type that has an image field attached to it like a library news item. Download a copy of the stories featured graphic. Remove that graphic, save the news item. Add the image back and save the graphic you saved locally. 
+* Test the ability of solr to index records. Visit https://library.princeton.edu/admin/config/search/search_api. Select the staff user index https://library.princeton.edu/admin/config/search/search_api/index/staff_users. 
+* * Select the option to "clear all indexed data". This will drop the staff index from solr. 
+* * https://library.princeton.edu/staff/directory will be empty
+* * Re-index the content at https://library.princeton.edu/admin/config/search/search_api/index/staff_users by selecting the option to "Index All Now". A dialog showing indexing progress will run. It will take 15-20 seconds. 
+* * https://library.princeton.edu/staff/directory will have user names displayed again. 
 
 
 If you encounter any error messages testing the above pages consult the watchdog log at: https://library-staging.princeton.edu/admin/reports/dblog. Filter to just "errors"

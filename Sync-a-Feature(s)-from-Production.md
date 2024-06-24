@@ -11,7 +11,7 @@
 1. List all the features
    Look for all overridden or needs review features
    ```
-   git checkout -b update_features<date>
+   git checkout -b update_features-$(date +"%Y-%m-%d:%H:%M:%S")
    lando drush fl
    ```
     ![Output from drush FL command](https://user-images.githubusercontent.com/1599081/66215849-607e1480-e692-11e9-84ad-b44085373223.png)
@@ -30,5 +30,5 @@
 1. Do a final feature list to be certain you have all the updates and push the branch up to github
    ```
    lando drush fl
-   git push origin update_features<date>
+   git push origin HEAD
    ```

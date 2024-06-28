@@ -11,7 +11,7 @@
 1. List all the features
    Look for all overridden or needs review features
    ```
-   git checkout -b update_features-$(date +"%Y-%m-%d:%H:%M:%S")
+   git checkout -b update_features-$(date +"%Y-%m-%d")
    lando drush fl
    ```
     ![Output from drush FL command](https://user-images.githubusercontent.com/1599081/66215849-607e1480-e692-11e9-84ad-b44085373223.png)
